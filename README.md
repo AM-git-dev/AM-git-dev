@@ -3,7 +3,7 @@
 
 ### 💡 À propos de moi :
 
-- 🔭 Je travaille actuellement sur un projet de **Clone de Discord**
+- 🔭 Je travaille actuellement sur un projet de **Clone de Discord** et d'un **Rogue Lite de DeckBuilding avec des mécaniques de DnD**
 - 🌱 J’apprends actuellement **Vue.js & Nuxt.js**
 - 👯 Je cherche à collaborer sur **des projets Open Source**
 - 💬 N'hésite pas a me contacter pour toutes question
