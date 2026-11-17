@@ -3,8 +3,8 @@
 
 ### 💡 À propos de moi :
 
-- 🔭 Je travaille actuellement sur un projet de **Clone de Discord** et d'un **Rogue Lite de DeckBuilding avec des mécaniques de DnD**
-- 🌱 J’apprends actuellement **Vue.js & Nuxt.js**
+- 🔭 Je travaille actuellement sur un **Jeu sous Godot** appelé **You're a Fishing Rod** ce jeu est un jeu a la frontiere entre Animal Crossing et d'autre jeu de simulation de vie, ou on a été reincarné en canne a pêche
+- 🌱 J’apprends actuellement **Blender et Godot**
 - 👯 Je cherche à collaborer sur **des projets Open Source**
 - 💬 N'hésite pas a me contacter pour toutes question
 - 🕸️ *Le code, c’est un super-pouvoir ! Mais un grand pouvoir implique de grandes responsabilités* 🕷️
