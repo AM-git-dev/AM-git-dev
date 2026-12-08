@@ -3,7 +3,7 @@
 
 ### 💡 À propos de moi :
 
-- 🔭 Je travaille actuellement sur un **Jeu sous Godot** appelé **You're a Fishing Rod** ce jeu est un jeu a la frontiere entre Animal Crossing et d'autre jeu de simulation de vie, ou on a été reincarné en canne a pêche
+- 🔭 Je travaille actuellement sur un **Jeu sous Godot** appelé **MarkBound : Les Veilleurs** un A-RPG / Hack'n'Slash pensé pour etre cross plateforme PC/Mobile avec des donjons courts et du TheoryCrafting, des push d'instances en solo ou en coop en ligne et toute feature en ligne disponibles
 - 🌱 J’apprends actuellement **Blender et Godot**
 - 👯 Je cherche à collaborer sur **des projets Open Source**
 - 💬 N'hésite pas a me contacter pour toutes question
